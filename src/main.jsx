@@ -1,9 +1,8 @@
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 
-// Redux
-import { Provider as ReduxProvider } from '@/contexts/ReduxContext.jsx'
-
+// Redux Lib
+import { Provider as ReduxProvider } from 'react-redux'
 import store from './store/store.js'
 
 createRoot(document.getElementById('root')).render(

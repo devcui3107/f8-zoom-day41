@@ -4,10 +4,9 @@ import RootLayout from '@/layouts/RootLayout'
 
 // Pages
 import FixScrollToTop from '@/components/FixScrollToTop'
-import EditTask from '@/pages/EditTask'
 import HomePage from '@/pages/Home'
-import NewTask from '@/pages/NewTask'
-import TaskList from '@/pages/TaskList'
+import ProductDetail from '@/pages/ProductDetail'
+import ProductList from '@/pages/ProductList'
 
 function AppRoutes() {
   return (
@@ -16,9 +15,8 @@ function AppRoutes() {
       <Routes>
         <Route path="/" element={<RootLayout />}>
           <Route index element={<HomePage />} />
-          <Route path="/task-list" element={<TaskList />} />
-          <Route path="/new-task" element={<NewTask />} />
-          <Route path="/edit-task/:id" element={<EditTask />} />
+          <Route path="/products" element={<ProductList />} />
+          <Route path="/product/:id" element={<ProductDetail />} />
         </Route>
       </Routes>
     </HashRouter>

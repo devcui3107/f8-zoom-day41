@@ -1,6 +1,5 @@
 import Logo from '@/components/Logo'
 import Navbar from '@/components/Navbar'
-import { Brain } from 'lucide-react'
 
 function Header() {
   return (
@@ -9,18 +8,6 @@ function Header() {
         <div className="flex justify-between items-center h-16">
           <Logo />
           <Navbar />
-
-          {/* CTA Button */}
-          <div className="hidden md:block">
-            <a
-              href="/redux.html"
-              target="_blank"
-              className="flex items-center gap-2 bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 shadow-md hover:shadow-lg"
-            >
-              <Brain size={16} />
-              Redux Cosplay
-            </a>
-          </div>
         </div>
       </div>
     </header>

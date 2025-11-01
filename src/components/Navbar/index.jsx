@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom'
 
 // Icons
-import { Calculator, Home, SquarePlus } from 'lucide-react'
+import { Calculator, Home } from 'lucide-react'
 
 const navbarList = [
   {
@@ -10,14 +10,9 @@ const navbarList = [
     icon: <Home size={16} />,
   },
   {
-    to: '/task-list',
-    label: 'Task List',
+    to: '/products',
+    label: 'Danh sách sản phẩm',
     icon: <Calculator size={16} />,
-  },
-  {
-    to: '/new-task',
-    label: 'New Task',
-    icon: <SquarePlus size={16} />,
   },
 ]
 
